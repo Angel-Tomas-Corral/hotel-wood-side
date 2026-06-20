@@ -1,0 +1,59 @@
+.amenities-section {
+  background: linear-gradient(180deg, #141414 0%, #1a1a1a 50%, #141414 100%);
+}
+
+.amenities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.amenity-card {
+  padding: 30px 20px;
+  background: linear-gradient(145deg, #222, #1a1a1a);
+  border-radius: 12px;
+  text-align: center;
+  transition: all 0.4s ease;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.amenity-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(212, 175, 55, 0.3);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.amenity-card h3 {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  color: #D4AF37;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.amenity-card p {
+  color: #888;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  font-weight: 300;
+}
+
+@media (max-width: 600px) {
+  .amenities-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .amenity-card {
+    padding: 25px 15px;
+  }
+
+  .amenity-card h3 {
+    font-size: 0.9rem;
+  }
+
+  .amenity-card p {
+    font-size: 0.8rem;
+  }
+}

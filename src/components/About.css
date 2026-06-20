@@ -1,0 +1,114 @@
+.about-section {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.about-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  z-index: 0;
+}
+
+.about-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(20,20,20,0.9) 0%, rgba(30,30,30,0.95) 100%);
+  z-index: 1;
+}
+
+.about-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 900px;
+  padding: 100px 5%;
+  text-align: center;
+}
+
+.about-content h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  margin-bottom: 0.8rem;
+  font-weight: 400;
+  letter-spacing: 4px;
+  color: #fff;
+}
+
+.about-divider {
+  width: 60px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+  margin: 0 auto 2rem;
+}
+
+.about-content > p {
+  color: #bbb;
+  font-size: clamp(1rem, 2.5vw, 1.1rem);
+  line-height: 1.9;
+  margin-bottom: 3rem;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  font-weight: 300;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+.feature {
+  padding: 35px 25px;
+  background: rgba(40, 40, 40, 0.6);
+  border-radius: 12px;
+  border: 1px solid rgba(212, 175, 55, 0.15);
+  backdrop-filter: blur(10px);
+  transition: all 0.4s ease;
+}
+
+.feature:hover {
+  transform: translateY(-8px);
+  border-color: rgba(212, 175, 55, 0.4);
+  background: rgba(50, 50, 50, 0.7);
+}
+
+.feature h3 {
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+  color: #D4AF37;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.feature p {
+  color: #999;
+  font-size: 0.9rem;
+  line-height: 1.7;
+  font-weight: 300;
+}
+
+@media (max-width: 600px) {
+  .about-content {
+    padding: 80px 5%;
+  }
+
+  .about-content h2 {
+    letter-spacing: 2px;
+  }
+
+  .features {
+    gap: 20px;
+  }
+
+  .feature {
+    padding: 25px 20px;
+  }
+}
